@@ -1,0 +1,373 @@
+@charset "utf-8";
+
+/* 행과 열의 여백을 조정하기 위한 값. 여백은 style="gap:px" */
+.stack-row-inline {
+    display: inline-grid;
+    grid-auto-flow: column;
+    align-items: center;
+}
+
+.stack-column-inline {
+    display: inline-grid;
+    grid-auto-flow: row;
+    align-items: center;
+}
+
+.stack-row {
+    display: grid;
+    grid-auto-flow: column;
+}
+
+.columns-two {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.stack-column {
+    display: grid;
+    grid-auto-flow: row;
+
+    &.half-width {
+        grid-template-columns: 1fr 1fr;
+        flex-grow: 1; // 부모가 flex 일결우
+    }
+
+    &.full-width {
+        width: 100%;
+    }
+
+    &.max-content {
+        grid-auto-columns: max-content;
+    }
+}
+
+/* 정렬 */
+.align-items-baseline {
+    align-items: baseline !important; 
+}
+.align-items-flex-start {
+    align-items: flex-start !important;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.align-items-start {
+    align-items: start;
+}
+
+.align-items-end {
+    align-items: end;
+}
+
+.center {
+    text-align: center;
+}
+.right {
+    text-align: right;
+}
+
+.justify-content-space-between {
+    justify-content: space-between;
+}
+
+.justify-content-start {
+    justify-content: start;
+}
+
+.justify-content-end {
+    justify-content: end;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.justify-items-center {
+    justify-items: center;
+}
+
+.content-title {
+    color: var(--color-body-text);
+    @include font(bold, 20);
+    margin-bottom: toRem(10);
+}
+
+.title {
+    color: var(--color-body-text);
+    @include font(bold, 20);
+}
+
+.content-sub-title {
+    color: var(--color-body-text);
+    @include font(bold, 20);
+    display: flex;
+    &.rightLabel {
+        justify-content: space-between;
+        align-items: end;
+        span.text {
+            @include font(regular, 13);
+        }
+    }
+    &.leftDetail {
+        gap:20px;
+        align-items: center;
+        .box {
+            background: rgba(255, 253, 231, 1);
+            padding:6px 10px;
+            border-radius: 10px;
+            @include font(bold, 14);
+            span {
+                @include font(bold, 16);
+                color: var(--color-primary-text);
+                @at-root {
+                    .dark .content-sub-title.leftDetail .box {
+                        background: var(--color-btn-color);
+                    }
+                }
+            }
+        }
+    }
+    
+    
+}
+
+.data-boxs {
+    border-radius: toRem(10);
+    background: var(--color-white-dark);
+    border: 1px solid var(--color-border);
+    padding: toRem(20);
+    width: 100%;
+    overflow-x: auto;
+    &.noPadding {
+        padding: 0 !important;
+    }
+}
+
+.gray-box {
+    background: var(--color-contents-bg);
+    border-radius: toRem(6);
+    padding: toRem(20);
+    &.flex {
+        display:flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: toRem(30);
+    }
+}
+
+.info-box {
+    background: var(--color-info-box);
+    border-radius: toRem(6);
+    padding: toRem(15);
+}
+
+
+
+// 강조 텍스트
+.a-text {
+    color: var(--color-accent);
+}
+
+// 기본 텍스트
+.b-text {
+    color: var(--color-body-text);
+}
+
+// 그레이 텍스트
+.g-text {
+    color: var(--color-gray-text);
+}
+// dim gray text
+.dim-g-text{
+    color: var(--color-dim-text);
+}
+
+// primary text
+.c-text {
+    color: var(--color-primary-text);
+}
+
+// 흰 텍스트
+.w-text {
+    color: var(--color-white-fixed);
+}
+.black-text {
+    color: var(--color-black);
+}
+
+// 기본 텝 배경
+.t-bg {
+    background-color: var(--color-content-tab);
+}
+
+.c-bg {
+    background-color: var(--color-primary);
+}
+
+.g-bg {
+    background-color: var(--color-button-default);
+}
+
+.purple-bg {
+    background-color: var(--color-purple) !important;
+}
+
+hr.line {
+    margin:0; padding:0; height:1px; display: block; border:none;
+    background: var(--color-hr-line);
+}
+.text-divid {
+    padding: 0 toRem(5);
+}
+
+
+/*
+*
+* font-size
+*
+*/
+.fn-30 {
+    @include font(regular, 30);
+
+    &.bold {
+        @include font(bold, 30);
+    }
+}
+.fn-20 {
+    @include font(regular, 20);
+    &.bold {
+        @include font(bold, 20);
+    }
+}
+.fn-18 {
+    @include font(regular, 18);
+
+    &.bold {
+        @include font(bold, 18);
+    }
+}
+
+.fn-16 {
+    @include font(regular, 16);
+    &.bold {@include font(bold, 16);}
+}
+.fn-14 {
+    @include font(regular, 14);
+    &.bold {
+        @include font(bold, 14);
+    }
+}
+.fn-13 {
+    @include font(regular, 13);
+
+    &.bold {
+        @include font(bold, 13);
+    }
+}
+.bold {
+    font-weight: bold;
+}
+
+.font-align {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: toRem(6);
+}
+
+
+
+/*
+*
+* etc
+*
+*/
+
+.wid100 { width: 100% !important;}
+
+.w-auto { width: auto !important;}
+
+.pointer {
+    cursor: pointer;
+}
+
+.underline-btn {
+    border-bottom:1px solid var(--color-body-text); color: var(--color-body-text); cursor: pointer;
+    &.g-text {border-bottom: 1px solid var(--color-gray-text); color: var(--color-gray-text);}
+}
+
+.bl-dot {
+    padding-left: toRem(10);
+    position:relative;
+    &::before {
+        content: "";
+        position:absolute; left:0; top:5px;
+        width:4px; height:4px; border-radius: 4px; background-color: var(--color-body-text);
+    }
+}
+
+.camera-btn {
+    border:1px solid var(--color-border);
+    background: var(--color-white);
+    @include font(body, 14);
+    padding:3px 8px;
+    border-radius: 4px;
+    display:flex; gap:4px;
+}
+
+.user-image {
+    border: 1px solid var(--color-hr-line);
+    border-radius: 5px;
+    // min-width: 75px;
+    // min-height: 100px;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+    }
+}
+
+.compare-image {
+    border: 1px solid var(--color-hr-line);
+    border-radius: 10px;
+    // min-width: 320px;
+    max-height: 426px;
+    overflow: hidden;
+    position:relative;
+    &.ai { max-height:513px; }
+    img {
+        width: 100%;
+    }
+    .label {
+        background: var(--color-primary);
+        color:var(--color-white-fixed);
+        border-radius: 5px;
+        padding:4px 6px;
+        position:absolute; top:10px;
+        &.right { right:10px; }
+        &.left { left:10px; }
+    }
+}
+
+.flex { display:flex; }
+
+.upDown {
+    padding-right:12px;
+    @include font(bold,14);
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 2px;
+    &.up {
+        color:rgba(208, 79, 90, 1);
+        background: url(../images/common/ic-chart-top-arrow.svg) no-repeat center right;
+    }
+    &.down {
+        color:rgba(38, 105, 208, 1);
+        background: url(../images/common/ic-chart-bottom-arrow.svg) no-repeat center right;
+    }
+}
+.byte {
+    text-align:right;
+    @include font(regular,13);
+}

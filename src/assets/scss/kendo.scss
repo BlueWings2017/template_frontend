@@ -1,0 +1,412 @@
+@charset "utf-8";
+
+.k-input-md .k-input-inner,
+.k-picker-md .k-input-inner, .k-checkbox-label,input.k-input,
+textarea.k-textarea {
+    color: var(--color-body-text);
+    &::placeholder {
+        color: var(--color-gray-text);
+    }
+}
+
+.k-button {
+   
+    &.small {
+        height:toRem(26);
+    }
+    
+    &.k-button-solid-base {
+        
+        &.line-bg {
+            color: var(--color-body-text) !important;
+            background-color: var(--color-white) !important;
+            border: 1px solid var(--color-border) !important;
+        }
+        &.purple-bg {
+            background-color: var(--color-purple) !important;
+            border-radius: 100px !important;
+            min-width: toRem(120) !important;
+        }
+        &.c-bg {
+            background-color: var(color-btn-color) !important;
+        }
+    }
+    .k-button-text {
+        display: flex;
+        gap: 3px;
+        align-items: center;
+    }
+    &.k-rounded-md {
+        // min-width: toRem(70);
+    }
+}
+
+.k-picker-solid:hover,
+.k-picker-solid.k-hover {
+    background: var(--color-form-bg);
+}
+
+.k-input, .k-button, .k-dropdownlist {
+    height: toRem(38);
+    background: var(--color-form-bg);
+    @at-root {
+        .dark .k-input, .k-button, .k-dropdownlist {
+            // @at-root 아이콘 변경
+        }
+    }
+    &.k-button-solid-base {
+        background-color: var(--color-button-default) !important;
+        color: var(--color-white-fixed);
+    }
+}
+
+.k-grid-table-wrap {
+    .k-input,.k-button,.k-dropdownlist {
+        height: toRem(28);
+    }
+}
+.k-button.k-icon-button {
+    &.k-calendar-nav-next,&.k-calendar-nav-pre {
+        background-color:transparent !important;
+    }
+    background-color: var(--color-btn-color) !important;
+} 
+.k-checkbox-md, .k-radio {
+    width:18px; height:18px;
+}
+
+.k-checkbox.k-checkbox-lg {
+    width: 22.5px;
+    height: 22.5px;
+    border-radius: 22.5px;
+    border-color: var(--color-large-checkbox-default);
+    color: var(--color-white-fixed);
+    background: var(--color-large-checkbox-default) url("data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3e%3cpath fill=%27none%27 stroke=%27white%27 stroke-linecap=%27square%27 stroke-linejoin=%27square%27 stroke-width=%272%27 d=%27M3,8 l3,3 l7-7%27/%3e%3c/svg%3e");
+
+}
+
+.k-checkbox.k-checkbox-lg+.k-checkbox-label {
+    @include font(bold, 20);
+}
+.k-checkbox-wrap.agree-txt {
+    .k-checkbox.k-checkbox-lg+.k-checkbox-label {
+            @include font(bold, 16);
+    }
+}
+
+.k-checkbox:checked,
+.k-checkbox.k-checked,
+.k-radio:checked,
+.k-radio.k-checked {
+    border-color: var(--color-btn-color);
+    color: white;
+    background-color: var(--color-btn-color);
+    &.k-state-focused,
+    &:hover,
+    &:active,
+    &:focus {
+        outline: none;
+        /* Remove default outline */
+        box-shadow: 0 0 0 var(--color-btn-color);
+        /* Add a box shadow for focus effect */
+    }
+}
+
+
+
+.k-radio, .k-checkbox {
+    background-color: var(--color-form-bg);
+}
+
+.k-textarea {
+    width: 100%; min-height:100px; padding: toRem(9);
+}
+
+.k-dropdownlist {
+    .k-button {
+        background: url(../images/common/menu-arrow.svg) no-repeat center center !important;
+        span.k-icon {display:none !important; }
+    }
+    
+    @at-root {
+        .dark .k-dropdownlist .k-button {
+        // @at-root 아이콘 변경
+            background: url(../images/common/menu-arrow-dark.svg) no-repeat center center !important;
+        }
+    }
+}
+
+.k-list-item.k-selected {
+    background-color: var(--color-btn-color) !important;
+    /* Set your custom color here */
+    color: var(--color-form-bg) !important;
+}
+.k-button-solid-primary {
+    background: var(--color-btn-color) !important;
+    border: 1px solid var(--color-btn-color) !important;
+    &.k-state-focused,&:hover, &:active, &:focus {
+        outline: none;
+        /* Remove default outline */
+        box-shadow: 0 0 0 var(--color-btn-color);
+        /* Add a box shadow for focus effect */
+    }
+}
+
+.k-tabstrip-items {
+    .k-item {
+        background: var(--color-content-tab);
+        color: var(--color-form-bg);
+        margin-right: 1px;
+        @include font(bold, 13);
+        &:hover,&:active {
+            color: var(--color-form-bg);
+            background: var(--color-content-tab);
+        }
+        &.k-active {
+            background: var(--color-btn-color);
+            color: var(--color-form-bg);
+        }
+    }
+}
+.k-content {border: none !important; padding: toRem(16) 0 !important;
+    .k-animation-container {
+        width: 100%;
+        > div {
+            > div {
+                display:flex;
+                flex-direction: column;
+                gap:10px;
+            }
+        }
+    }
+}
+
+
+ .k-tabstrip {
+    overflow:hidden; 
+ }
+
+.k-tabstrip-content,
+.k-tabstrip>.k-content { background : transparent !important;}
+
+.k-tabstrip-content {
+    .k-animation-container {
+        width: 100%;
+    }
+}
+
+.k-content.k-scrollable.k-time-container {
+    padding: 0 !important;
+}
+.k-time-list-item,
+.k-time-list .k-item {
+    height:27px; padding-block: 0 !important; padding-inline: 0 !important;
+    > span {
+        position: relative;
+        top: 5px;
+    }
+}
+
+.k-time-separator {
+    top:10px; right:22px;
+}
+
+.k-color-picker,
+.k-colorpicker {
+    border:none; background: none; position:relative;
+    .k-button-md.k-icon-button .k-button-icon {
+        display:none;
+    }
+    .k-button.k-button-solid-base {
+        position:absolute; left:0; top:0; background: none !important; width:18px; height:18px; z-index:2;
+        
+    }
+}
+
+.k-tabstrip-items .k-link {
+    color: var(--color-white-fixed)
+}
+
+.k-checkbox-wrap {
+        align-self: auto;
+}
+
+
+// .k-dateinput.k-input {
+//     width:100%;
+// }
+// .k-input,
+// .k-picker {
+//     // max-width: 50% !important;
+//     overflow:hidden;
+// }
+
+
+/**
+*
+*
+* grid 
+*
+*/
+.grid-td-box {
+    display:flex; gap: 10px;
+}
+.k-table {
+    width:  100% !important;
+}
+.k-button-group {
+    display:flex;
+    >.k-button {
+        flex: 1 1 auto;
+    }
+}
+
+.k-radio-list {
+   li { padding: 5px 0;}
+}
+.k-radio-list.k-list-horizontal {
+    row-gap:0; column-gap: 16px;
+}
+
+.k-input-solid.k-invalid,
+.k-input-solid.ng-invalid.ng-touched,
+.k-input-solid.ng-invalid.ng-dirt {
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+input.k-input:disabled,
+input.k-input[disabled],
+textarea.k-textarea:disabled,
+textarea.k-textarea[disabled] {
+    background: var(--color-input-disabled);
+}
+
+
+.k-button.k-icon-button.k-pager-nav { background-color: var(--color-white-dark) !important;}
+.k-pager.k-pager-md.k-grid-pager {
+    background-color: var(--color-white-dark) !important;
+}
+.k-grid {
+    border:1px solid var(--color-border) !important;
+    background-color: var(--color-white-dark) !important;
+}
+.k-column-title {
+    color: var(--color-body-text) !important;
+}
+.k-grid-header,
+.k-grouping-header,
+.k-grid-add-row,
+.k-grid-footer { background-color: var(--color-white-dark) !important;}
+.k-grid-content {background-color: var(--color-white-dark) !important;}
+
+.k-tabstrip-items-wrapper {
+    border-color: var(--color-border)
+}
+.k-list {
+    .k-list-content {
+        .k-list-ul {
+            .k-list-item {
+                background: var(--color-white-dark) !important;
+                &.k-selected {
+                    background: var(--color-primary) !important;
+                    .k-list-item-text {
+                        color: var(--color-white-fixed) !important;
+                    }
+                }
+                .k-list-item-text {
+                    color: var(--color-black) !important;
+                }
+            }
+        }
+    }
+}
+// 동적으로 생성되는 kendo ui의 다크모드 적용 샘플 코드
+#app:has(.dark) {
+        
+}
+
+.k-list-container.k-popup.k-child-animation-container {
+    border:none !important;
+}
+
+.k-popup, .k-calendar, .k-timeselector {
+    border: none !important; // rgba(0, 0, 0, 0.08);
+    color: var(--color-body-text);// #424242; 
+    background-color: var(--color-white-dark); //#ffffff;
+    .k-calendar-caption {
+        color: var(--color-body-text);
+    }
+}
+.k-time-list::before,
+.k-time-list::after {
+    box-shadow: 0 0 3em 1.5em var(--color-white-dark);
+}
+
+.k-time-list-wrapper.k-focus .k-title {
+    color: var(--color-body-text);
+}
+.k-time-highlight {
+    border-color: rgba(0, 0, 0, 0.08);
+    background-color: var(--color-white);
+}
+
+.k-time-list-item,
+.k-time-list .k-item {
+    color: var(--color-black);
+}
+.k-list {
+    .k-list-item {
+        border-bottom: 1px solid var(--color-border);
+        &:last-child{
+            border-bottom: none !important;
+        }
+    }
+}
+
+.k-grid-table-ul {
+    li {
+        border-top: 1px solid var(--color-border);
+        padding: 2px 0;
+        &:first-child {
+            border-top:none;
+        }
+    }
+}
+.k-grid-header,
+.k-grid-header-wrap,
+.k-grouping-header,
+.k-grid .k-table-th,
+.k-grid td,
+.k-grid .k-table-td,
+.k-grid-footer,
+.k-grid-footer-wrap,
+.k-grid-content-locked,
+.k-grid-footer-locked,
+.k-grid-header-locked,
+.k-filter-row>.k-table-th,
+.k-filter-row>td,
+.k-filter-row>.k-table-td {
+    border-color: var(--color-border);
+}
+.k-grid .k-cell-inner>.k-link {
+    background: var(--color-info-box);
+    
+}
+.k-pager-sizes.k-label, .k-pager-info {
+    color: var(--color-body-text);
+}   
+
+.k-daterangepicker .k-dateinput {
+    width: 100% !important;
+}
+
+@at-root {
+
+    .dark .k-pager {
+            .k-button-md.k-icon-button .k-button-icon {
+                background: #d1d0d8;
+            }
+        }
+}
+
+

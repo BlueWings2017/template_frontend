@@ -1,0 +1,215 @@
+@import './_mixin.scss';
+
+// ---------------------------------------------------------------------
+// 주요 색상
+// ---------------------------------------------------------------------
+
+$color-orange: #dc7431;
+$color-gray: #6c757e;
+$color-pink: #e5939a;
+$color-blue: #2867ad;
+$color-green: #12b967;
+$color-aqua: #11aca8;
+$color-dark: #283142;
+
+$color-orange-light: #e59765;
+$color-gray-light: #b5babe;
+$color-pink-light: #ead3d580;
+$color-blue-light: #5e8dc1;
+$color-green-light: #9cdcb4;
+$color-aqua-light: #9bd6d4;
+$color-dark-light: #9398a1;
+
+$color-orange-dark: #a75223;
+$color-gray-dark: #535b62;
+$color-pink-dark: #e5737d;
+$color-blue-dark: #002247;
+$color-green-dark: #00994b;
+$color-aqua-dark: #008c89;
+$color-dark-dark: #283142;
+
+$color-orange-bg: #dc743133;
+$color-gray-bg: #6c757e33;
+$color-pink-bg: #ead3d580;
+$color-blue-bg: #0072bb33;
+$color-green-bg: #12b96733;
+$color-aqua-bg: #11aca833;
+$color-dark-bg: #28314233;
+$color-top-menu-bg: #ffffff33;
+
+$color-accent: #d70051;
+
+$color-black: #000000;
+$color-white: #ffffff;
+
+$inputBorder: #dddddd;
+$placeHolder: #888;
+
+$content-back-color: #eef0f5;
+
+$tab-default: #878d9f;
+$btn-default: #7c8295;
+
+// etc color
+$color-purple: #8d63e6;
+$color-table-select: #fffbcc; // rgba(255, 251, 204, 1)
+$color-table-select-light: rgba(255, 251, 204, 0.2);
+$color-table-hover: #fae1e3;
+$color-btn-color: #d04f5a;
+$color-input-disabled: #f4f3f3;
+$color-large-checkbox-default: #cdcdcd;
+
+$transition-duration: 0.4s;
+$transition-timing-function: ease-out;
+
+$theme-map-palette: (
+  --color-primary: $color-orange,
+  --color-primary-text: $color-orange-dark,
+  --color-primary-light: $color-orange-light,
+  --color-menu-bg: $color-orange-bg,
+  --color-top-menu-bg: $color-top-menu-bg,
+
+  --color-accent: #f6742b,
+
+  --color-gray-text: #9a9a9a,
+  --color-body-text: #555,
+  --color-dim-text: #b5b5b5,
+  --color-border: #d7dae4,
+
+  --color-black: $color-black,
+  --color-white: $color-white,
+  --color-black-fixed: $color-black,
+  --color-white-fixed: $color-white,
+  --color-white-dark: $color-white,
+
+  --color-setting-bg: #f9f9f9,
+  --color-setting-li-active-bg: #eff0f6,
+  --color-contents-bg: $content-back-color,
+  --color-tab-content: $color-orange,
+
+  --color-content-tab: $tab-default,
+  --color-button-default: $btn-default,
+
+  --color-info-box: #fafafa,
+
+  // rgba(250, 250, 250, 1)
+  --color-form-bg: #fff,
+  --color-hr-line: #e7e7e7,
+  // rgba(231, 231, 231, 1)
+  --color-bg-gray: #f3f3f3,
+
+  // rgba(243, 243, 243, 1)
+  --color-purple: $color-purple,
+  --color-table-select: $color-table-select,
+  --color-table-select-light: $color-table-select-light,
+
+  --color-table-hover: $color-table-hover,
+  --color-btn-color: $color-btn-color,
+  --color-sms-title-bg: #f6f6f6,
+  --color-input-disabled: $color-input-disabled,
+  --color-disabled-border: #00000014,
+  --color-large-checkbox-default: $color-large-checkbox-default,
+
+  --color-navigate: #f6742b,
+);
+
+$theme-map-orange: (
+  --color-primary: $color-orange,
+  --color-primary-text: $color-orange-dark,
+  --color-primary-light: $color-orange-light,
+  --color-menu-bg: $color-orange-bg,
+  --color-tab-content: $color-orange,
+  --color-btn-color: #a75223,
+
+  --color-accent: $color-accent,
+);
+$theme-map-gray: (
+  --color-primary: $color-gray,
+  --color-primary-text: $color-gray-dark,
+  --color-primary-light: $color-gray-light,
+  --color-menu-bg: $color-gray-bg,
+  --color-tab-content: $color-gray,
+  --color-accent: $color-accent,
+);
+$theme-map-pink: (
+  --color-primary: $color-pink,
+  --color-primary-text: $color-pink-dark,
+  --color-primary-light: $color-pink-light,
+  --color-menu-bg: $color-pink-bg,
+  --color-tab-content: $color-pink,
+  --color-btn-color: $color-btn-color,
+  --color-accent: $color-accent,
+);
+$theme-map-blue: (
+  --color-primary: $color-blue,
+  --color-primary-text: $color-blue-dark,
+  --color-primary-light: $color-blue-light,
+  --color-menu-bg: $color-blue-bg,
+  --color-tab-content: $color-blue,
+  --color-btn-color: #1d487f,
+  --color-accent: $color-accent,
+);
+$theme-map-green: (
+  --color-primary: $color-green,
+  --color-primary-text: $color-green-dark,
+  --color-primary-light: $color-green-light,
+  --color-menu-bg: $color-green-bg,
+  --color-tab-content: $color-green,
+  --color-btn-color: #397f46,
+  --color-accent: $color-accent,
+);
+$theme-map-aqua: (
+  --color-primary: $color-aqua,
+  --color-primary-text: $color-aqua-dark,
+  --color-primary-light: $color-aqua-light,
+  --color-menu-bg: $color-aqua-bg,
+  --color-tab-content: $color-aqua,
+  --color-btn-color: #337573,
+  --color-accent: $color-accent,
+);
+
+$theme-map-dark: (
+  --color-primary: #242b3a,
+  //$color-dark,
+  --color-primary-text: #d1d0d7,
+  --color-primary-light: $color-dark-light,
+  --color-menu-bg: $color-dark-bg,
+  --color-tab-content: $color-white,
+
+  --color-border: #343e4f,
+  --color-gray-text: #a4a9b6,
+  --color-dim-text: #555a68,
+  --color-body-text: #d7d6dc,
+  --color-black: $color-white,
+  --color-white: $color-black,
+  --color-white-fixed: #fff,
+  --color-white-dark: #4d5568,
+  --color-white-dim: #fff,
+  --color-setting-bg: $color-dark,
+  --color-contents-bg: #323b4b,
+  --color-setting-li-active-bg: #242b3a,
+
+  --color-button-default: #7c8295,
+
+  --color-content-tab: $tab-default,
+  --color-info-box: #273044,
+  --color-form-bg: #242b3a,
+  --color-hr-line: #2b3647,
+  --color-bg-gray: #242b3a,
+
+  --color-table-select: #454177,
+  --color-table-select-light: rgba(69, 65, 119, 0.2),
+  --color-table-hover: #34476f,
+  --color-btn-color: #413dbc,
+  --color-accent: $color-accent,
+  --color-input-disabled: #323b4b,
+);
+
+// Zeplin에 표시되는 px을 rem 단위로 변환할 때 쓰는 마법의 수
+$modifier: 13;
+
+// 텍스트가 여러 줄로 표시되는 경우 기본 행간
+$line-height: 1.5;
+
+// 화면의 상하/좌우 기본 여백
+$base-padding: toRem(80);

@@ -1,0 +1,107 @@
+.mobile-wrap {
+    overflow: hidden;
+    display:flex;
+    flex-direction: column;
+    .m-header {
+        flex: 0 0 auto;
+        background-color: var(--color-primary);
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: toRem(8) toRem(20);
+        .logo img { width:toRem(120); }
+        .tit {
+            color: var(--color-white-fixed);
+            @include font(bold, 16);
+        }
+    }
+    .m-body {
+        flex: 1 1 auto;
+        overflow-y: auto;
+        padding: toRem(30) toRem(15);
+        .k-tabstrip-items {
+            .k-item {
+                flex: 1 1 auto;
+                text-align:center;
+                .k-link {
+                    justify-content: center;
+                }
+            }
+        }
+        .k-tabstrip-content {
+            padding: toRem(30) 0;
+            border: none !important;
+        }
+        .form-wrap {
+            &.mobile {
+                gap: toRem(25);
+            }
+            .flex-auto {
+                flex: 1 1 auto !important;
+                width: auto !important;
+                max-width: none;
+            }
+        }
+        .write-form {
+            &.mobile {
+                flex-direction: column;
+                gap: toRem(10);
+                align-items: normal;
+            }
+        }
+    }
+
+    .m-nodata { 
+        background: var(--color-bg-gray);
+        padding: toRem(40) toRem(10);
+        border-radius: toRem(4);
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        p { text-align:center; }
+    }
+    .m-date {
+        display:flex;
+        flex-direction: row;
+        gap: toRem(5);
+        align-items: center;
+    }
+    .arrow-btn {
+        display:flex;
+        flex-direction: row;
+        align-self: normal;
+        .arrow {
+            display: flex;
+            align-items: center;
+            border:1px solid var(--color-hr-line);
+            padding:0 toRem(5);
+            &.left {
+                border-radius: toRem(6) 0 0 toRem(6);
+                
+            }
+            &.right {
+                margin-left:-1px;
+                border-radius: 0 toRem(6) toRem(6) 0;
+                img {
+                    rotate: 180deg;
+                }
+            }
+        }
+    }
+    .m-store {
+        display:flex;
+        flex-direction: row;
+        gap: toRem(10);
+    }
+    .m-tel {
+        background: url(../images/mobile/ic-call.svg) no-repeat left center;
+        padding-left: toRem(25);
+        color: var(--color-btn-color);
+        cursor: pointer;
+        @include font(bold, 18);
+        span {
+            border-bottom: 1px solid var(--color-btn-color);
+        }
+    } 
+}

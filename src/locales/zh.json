@@ -1,0 +1,17 @@
+{
+  "ko": "KOR",
+  "en": "ENG",
+  "zh": "CHN",
+  "alarm": "알림",
+  "userName": "님",
+  "login": "로그인",
+  "logout": "로그아웃",
+  "saveId": "아이디 저장",
+  "closeTab": "탭닫기",
+  "closeTabTooltip": "전체 탭 닫기",
+  "refresgTooltip": "새로고침",
+  "colorTheme": "색상테마",
+  "menuLocation": "메뉴위치",
+  "menuLocationTooltip": "좌측/상단 메뉴위치 변경",
+  "locale": "언어설정"
+}

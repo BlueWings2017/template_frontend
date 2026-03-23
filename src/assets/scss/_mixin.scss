@@ -1,0 +1,53 @@
+@mixin color($color) {
+  @if $color == blue {
+    color: var(--color-blue);
+  } @else if $color == red {
+    // color: var(--color-red);
+  } 
+}
+
+@mixin backgroundColor($color) {
+  @if $color == blue {
+    background: var(--color-blue);
+  } @else if $color == red {
+    // background: var(--color-red);
+  } 
+}
+
+@mixin font($weight, $px: 13) {
+  @if $weight == light {
+    font-weight: 300;
+  } @else if $weight == regular {
+    font-weight: 400;
+  } @else if $weight == bold {
+    font-weight: 700;
+  } @else if $weight == extraBold {
+    font-weight: 800;
+  }
+  font-size: toRem($px);
+}
+
+@function toRem($value) {
+  $remValue: calc($value / $modifier) + rem;
+  @return $remValue;
+}
+
+@mixin keyframes($name) {
+  @-webkit-keyframes #{$name} {
+    @content;
+  }
+  @keyframes #{$name} {
+    @content;
+  }
+}
+
+@mixin animation($str) {
+  -webkit-animation: #{$str};
+  animation: #{$str};
+}
+
+@mixin spread-map($map: ()) {
+  @each $key, $value in $map {
+    #{$key}: $value;
+  }
+}

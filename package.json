@@ -1,0 +1,88 @@
+{
+  "name": "blws_framework",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "vue-cli-service --max_old_space_size=4096 build --mode=prod",
+    "build_qa": "vue-cli-service --max_old_space_size=4096 build --mode=qa",
+    "lint": "vue-cli-service lint",
+    "dev": "npx kendo-ui-license activate && vue-cli-service serve --mode=dev",
+    "prod": "npx kendo-ui-license activate && vue-cli-service serve --mode=prod",
+    "qa": "npx kendo-ui-license activate && vue-cli-service serve --mode=qa",
+    "license": "npx kendo-ui-license activate",
+    "i18n:report": "vue-cli-service i18n:report --src \"./src/**/*.?(js|vue)\" --locales \"./src/locales/**/*.json\""
+  },
+  "dependencies": {
+    "@mdi/font": "5.9.55",
+    "@progress/kendo-charts-vue-wrapper": "latest",
+    "@progress/kendo-file-saver": "^1.1.1",
+    "@progress/kendo-licensing": "^1.3.3",
+    "@progress/kendo-svg-icons": "^2.0.0",
+    "@progress/kendo-theme-default": "^7.0.2",
+    "@progress/kendo-ui": "latest",
+    "@progress/kendo-vue-buttons": "^4.1.0",
+    "@progress/kendo-vue-dateinputs": "^4.1.0",
+    "@progress/kendo-vue-dropdowns": "^4.1.0",
+    "@progress/kendo-vue-editor": "^4.2.0",
+    "@progress/kendo-vue-excel-export": "^4.3.1",
+    "@progress/kendo-vue-grid": "^4.1.1",
+    "@progress/kendo-vue-inputs": "^4.1.0",
+    "@progress/kendo-vue-intl": "^4.3.1",
+    "@progress/kendo-vue-labels": "^4.1.0",
+    "@progress/kendo-vue-layout": "^4.1.0",
+    "@progress/kendo-vue-scrollview": "^4.3.1",
+    "@progress/kendo-vue-tooltip": "^4.1.1",
+    "@progress/kendo-vue-treelist": "^5.1.0",
+    "@progress/kendo-vue-treeview": "^5.1.0",
+    "@progress/kendo-vue-upload": "^5.1.0",
+    "axios": "^1.6.5",
+    "cldr-core": "^44.1.0",
+    "cldr-dates-full": "^44.1.0",
+    "cldr-numbers-full": "^44.1.0",
+    "core-js": "^3.8.3",
+    "dayjs": "^1.11.10",
+    "print-js": "^1.6.0",
+    "roboto-fontface": "*",
+    "sass": "^1.69.5",
+    "sass-loader": "^13.3.2",
+    "vue": "^3.2.13",
+    "vue-i18n": "^9.1.0",
+    "vue-router": "^4.2.5",
+    "vuetify": "^3.0.0-beta.0",
+    "vuex": "^4.1.0",
+    "webfontloader": "^1.0.0",
+    "xlsx": "^0.17.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@babel/eslint-parser": "^7.12.16",
+    "@intlify/vue-i18n-loader": "^3.0.0",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-eslint": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "eslint": "^7.32.0",
+    "eslint-plugin-vue": "^8.0.3",
+    "vue-cli-plugin-i18n": "~2.3.2",
+    "vue-cli-plugin-vuetify": "~2.5.8",
+    "webpack-plugin-vuetify": "^2.0.0-alpha.0"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/vue3-essential"
+    ],
+    "parserOptions": {
+      "parser": "@babel/eslint-parser"
+    },
+    "rules": {}
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
